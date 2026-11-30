@@ -7,10 +7,10 @@ gdtoolkit==4.5.0
 
 # Static analysis of this repository's own workflows: token scope, injection
 # through ${{ }} into run blocks, unpinned third-party actions.
-zizmor==1.32.0
+zizmor==1.33.1
 
 # Lint and format check for tools/*.py and hammerforge_mcp/.
-ruff==0.17.5
+ruff==0.17.6
 
 # hammerforge_mcp/: the MCP SDK its server is built on, and the test runner for
 # its tests. pyproject.toml there says mcp>=2.3,<3; CI pins the exact one.
@@ -24,4 +24,4 @@ check-jsonschema==0.39.0
 # local runner still covers every step of CI's two lint jobs. gdtoolkit happens
 # to pull PyYAML in today; that is a transitive fact, and this guard is one of
 # the things that exists so facts stop being taken on trust.
-PyYAML==6.0.3
+PyYAML==6.0.4
