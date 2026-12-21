@@ -3,14 +3,14 @@
 # arguments in ci.yml, where nothing watched them.
 
 # gdformat --check and gdlint over addons/hammerforge/ and tests/.
-gdtoolkit==4.5.0
+gdtoolkit==4.8.0
 
 # Static analysis of this repository's own workflows: token scope, injection
 # through ${{ }} into run blocks, unpinned third-party actions.
 zizmor==1.33.1
 
 # Lint and format check for tools/*.py and hammerforge_mcp/.
-ruff==0.17.6
+ruff==0.17.7
 
 # hammerforge_mcp/: the MCP SDK its server is built on, and the test runner for
 # its tests. pyproject.toml there says mcp>=2.3,<3; CI pins the exact one.
